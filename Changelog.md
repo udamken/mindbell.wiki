@@ -1,5 +1,6 @@
 ### 2.5.4 (upcoming)
 
+* MindBell can now be activated/deactivated by alarm icon in action bar
 * Icons replaced by icons from Material Icon Library
 * SDK level increased to (minimum 11 and) target 23
 
