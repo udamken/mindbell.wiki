@@ -1,0 +1,39 @@
+### 2.5.4 (upcoming)
+
+* Icons replaced by icons from Material Icon Library
+* SDK level increased to (minimum 11 and) target 23
+
+### 2.5.3
+
+* Preference added for Lollipop and higher to show notification texts on lock screen
+
+### 2.5.2
+
+* Copyright updated in source code
+
+### 2.5.1
+
+* IDE moved to Eclipse Mars.2 with Andmore
+
+### 2.5.0
+
+* Package renamed to de.dknapps.mindbell
+* About dialog redesigned to reflect upcoming maintainer change
+
+### 2.4.3 (com.googlecode.mindbell)
+
+* Promo popup reused as migration reminder (to de.dknapps.mindbell)
+
+### 2.4.2 (com.googlecode.mindbell)
+
+* Reset alarm volume to it's original value after ringing the bell
+
+### 2.4.1 (com.googlecode.mindbell)
+
+* MindBell activation can be restricted to selected weekdays
+* SDK level increased to minimum 11 (and target 17)
+
+### 2.4.0 (com.googlecode.mindbell)
+
+* Hidden menu issues fixed
+* SDK level increased to minimum 10 and target 17
