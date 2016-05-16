@@ -1,6 +1,7 @@
 ### 2.5.4 (upcoming)
 
-* MindBell can now be activated/deactivated by icon in action bar
+* Bell no long ring immediately after leaving settings or after pressing bell button
+* MindBell can now be activated/deactivated additionally by icon in action bar
 * New icons following Material Design (white notification icons) or used from Material Icon Library
 * SDK level increased to (minimum 11 and) target 23
 
