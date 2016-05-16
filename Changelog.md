@@ -1,4 +1,4 @@
-### 2.5.4 (upcoming)
+### 2.5.4
 
 * Bell no long ring immediately after leaving settings or after pressing bell button
 * MindBell can now be activated/deactivated additionally by icon in action bar
