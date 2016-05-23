@@ -24,23 +24,23 @@
 
 ### 2.5.0
 
-* Package renamed to de.dknapps.mindbell
+* Packages renamed to de.dknapps.mindbell
 * About dialog redesigned to reflect upcoming maintainer change
 
-### 2.4.3 (com.googlecode.mindbell)
+### 2.4.3
 
 * Promo popup reused as migration reminder (to de.dknapps.mindbell)
 
-### 2.4.2 (com.googlecode.mindbell)
+### 2.4.2
 
 * Reset alarm volume to it's original value after ringing the bell
 
-### 2.4.1 (com.googlecode.mindbell)
+### 2.4.1
 
 * MindBell activation can be restricted to selected weekdays
 * SDK level increased to minimum 11 (and target 17)
 
-### 2.4.0 (com.googlecode.mindbell)
+### 2.4.0
 
 * Hidden menu issues fixed
 * SDK level increased to minimum 10 and target 17
