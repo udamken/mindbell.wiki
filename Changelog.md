@@ -1,3 +1,8 @@
+### 2.5.5
+
+* Package renaming reverted to com.googlecode.mindbell (so MindBell keeps it's identity)
+* SDK level increased to minimum 16 (and target 23) ... due to lack of a test environment
+
 ### 2.5.4
 
 * Bell no longer rings immediately after leaving settings or after pressing bell button
