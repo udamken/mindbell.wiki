@@ -1,3 +1,10 @@
+### 2.5.6
+
+* Added feedback message when clicking bell-on icon
+* Hint added how to ring the bell which in turn shows how to activate the bell
+* Brought weekday abbreviations in order according to locale
+* Show text how to activate the bell longer because text is longer now
+
 ### 2.5.5
 
 * Package renaming reverted to com.googlecode.mindbell (so MindBell keeps it's identity)
