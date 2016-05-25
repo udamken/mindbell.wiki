@@ -1,3 +1,7 @@
+### 2.5.7
+
+* Update notification additionally on volume change action (needed for some devices)
+
 ### 2.5.6
 
 * Added feedback message when clicking bell-on icon
