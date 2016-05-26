@@ -1,4 +1,4 @@
-### 2.5.8
+### 2.5.8/2.5.9
 
 * Reset alarm volume to it's original value after ringing the bell multiple times (concurrently)
 
