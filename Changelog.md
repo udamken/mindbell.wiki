@@ -1,3 +1,7 @@
+### 2.5.8
+
+* Reset alarm volume to it's original value after ringing the bell multiple times (concurrently)
+
 ### 2.5.7
 
 * Update notification additionally on volume change action (needed for some devices)
