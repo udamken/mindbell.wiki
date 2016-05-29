@@ -1,4 +1,8 @@
-### 2.5.8/2.5.9
+### 2.5.11/2.5.12
+
+* Request permission as required for new permission model (SDK level 23)
+
+### 2.5.8/2.5.9/2.5.10
 
 * Reset alarm volume to it's original value after ringing the bell multiple times (concurrently)
 
