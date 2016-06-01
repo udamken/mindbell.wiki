@@ -15,3 +15,7 @@ To be precise READ_PHONE_STATE is only needed to detect incoming or outgoing cal
 ### Why doesn't the notification bell turn over during incoming or outgoing calls?
 
 Probably because you did not grant the permission READ_PHONE_STATE. There is an open issue that MindBell does not correctly request this permission on Android Marshmallow and above. Or because you denied the permission after installation. However, you can grant the permission via _Android Settings > Apps > MindBell > Permissions > Phone_.
+
+### Why doesn't the notification bell turn over every time when muting/demuting?
+
+MindBell doesn't get informed in time about muting/demuting when using oder enabling/disabling the new modes priority-only and do-not-disturb introduced in Lollipop and Marshmallow. There is an open issue for that. As a bypass: Opening and closing MindBell settings updates notification and turns over the bell.
