@@ -14,7 +14,7 @@ To be precise READ_PHONE_STATE is only needed to detect incoming or outgoing cal
 
 ### Why doesn't the notification bell turn over during incoming or outgoing calls?
 
-Probably because you did not chose to mute the phone during phone calls or because you denied the permission READ_PHONE_STATE after installation.
+Probably because you did not choose to mute the phone during phone calls or because you denied the permission READ_PHONE_STATE after installation.
 
 ### Why doesn't the notification bell turn over every time when muting/demuting?
 
