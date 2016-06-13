@@ -1,3 +1,11 @@
+### 2.5.14
+
+* Fixed scheduling issues by using different AlarmManager methods for higher SDK levels
+
+### 2.5.13
+
+* Option to choose previous notification icon added to the settings (brings back golden bowl on some devices)
+
 ### 2.5.11/2.5.12
 
 * Request permission as required for new permission model (SDK level 23)
