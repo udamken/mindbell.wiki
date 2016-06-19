@@ -1,4 +1,4 @@
-### 2.5.14
+### 2.5.14 (beta)
 
 * Fixed scheduling issues by using different AlarmManager methods for higher SDK levels
 
